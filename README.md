@@ -1,5 +1,11 @@
 # ✨ Softbody Playground — interactive visual playground & soft-body physics Agent Skill
 
+![softbody-playground-skill hero](assets/hero.svg)
+
+```bash
+npx skills add ruslaimob/softbody-playground-skill
+```
+
 ![Softbody Playground demo — wobbling jelly in a particle galaxy](assets/demo.svg)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
