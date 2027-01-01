@@ -1,5 +1,11 @@
 # ✨ Softbody Playground — 强视觉交互游乐场与软体物理 Agent Skill
 
+![softbody-playground-skill hero](assets/hero.svg)
+
+```bash
+npx skills add ruslaimob/softbody-playground-skill
+```
+
 ![Softbody Playground 演示 — 粒子星系中晃动的果冻](assets/demo.svg)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
